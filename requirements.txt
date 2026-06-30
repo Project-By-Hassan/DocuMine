@@ -1,0 +1,7 @@
+streamlit
+PyMuPDF
+pdfplumber
+pandas
+groq
+reportlab
+python-dotenv
