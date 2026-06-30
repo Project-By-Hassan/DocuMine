@@ -716,7 +716,7 @@ with st.sidebar:
 # ─────────────────────────────────────────────
 
 # ── Mobile Tools Panel (expander — always accessible) ──
-with st.expander("⚙️ Tools — Find & Replace · Export · Clear", expanded=False):
+with st.expander("⚙️ Tools — Find & Replace · Export · Clear", expanded=True):
     mc1, mc2 = st.columns(2)
     with mc1:
         st.markdown("**🔍 Find & Replace**")
